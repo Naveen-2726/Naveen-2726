@@ -8,7 +8,7 @@
 
 ## 🚀 About Me
 
-AI & Data Science Engineer | Backend Developer  
+AI & Data Science Engineer | Fullstack Developer | Machine Learning
 
 Building secure, scalable **AI-powered systems** with a strong focus on backend engineering, cloud deployment, and real-world problem solving.
 
